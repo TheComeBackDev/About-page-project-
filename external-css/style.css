@@ -1,0 +1,63 @@
+/* 
+    Project: ComeBackDev About Page
+    Author: [ComeBackDev]
+    Description: Styling with :root variables for consistent theming
+    Note: I'm still learning! Suggestions, corrections and improvements are welcome.
+    Github: https://github.com/TheComeBackDev/About-page-project-.git 
+*/
+
+* {
+    margin: 0; /* Removes default space around page */
+    padding: 0; /* Removes default space inside */
+}
+
+:root {
+    --main-bg: #f9f9f9;
+    --main-text: #333;
+    --header-color: #0077cc;
+    --footer-bg: #333;
+    --header-footer-text: white;
+    --hover-color: yellow;
+}
+
+body { 
+    font-family: Arial, sans-serif; /* Sets the font style */
+    background-color: var(--main-bg); /* Light grey background from root */
+    color: var(--main-text); /* Dark grey text from root */
+}
+
+header {
+    background-color: var(--header-color); /* Blue background from root */
+    color: var(--header-footer-text); /* Wwhite text from root */
+    text-align: center; /* Centers text */
+    padding: 20px; /* Adds space inside */
+} 
+
+section {
+    padding: 20px; /* Adds spcae inside */
+    max-width: 800px; /* Page content won't stretch too wide */
+    margin: auto; /* Centers the section */
+}
+
+h2, h3 {
+    color: var(--header-color); /* Blue section titles from root */
+}
+
+h4 {
+    margin-top: 5px; /* Gap at the top */
+}
+
+ul {
+    list-style-type: square; /* Bullet point style, square */
+}
+
+footer {
+    background-color: var(--footer-bg); /* Dark background from root */
+    color: var(--header-footer-text); /* White text from root */
+    text-align: center; /* Center text */
+    padding: 10px; /* Space inside */
+}
+
+footer a:hover {
+    color: var(--hover-color);
+}

@@ -1,0 +1,111 @@
+<!--
+    Project: ComeBackDev About Page
+    Author: [ComeBackDev]
+    Description: A simple about page using internal CSS
+    Feedback: I'm still learning! Suggestions, corrections and improvements are welcome!
+    View the project here:
+     https://github.com/TheComeBackDev/About-page-project-.git 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width" initial-scale="1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>ComeBackDev - Internal CSS</title>
+
+        <style>
+
+/* 
+    Description: Internal-CSS, Styles for the About Page Project.
+*/
+
+* {
+    margin: 0; /* Removes default space around page */
+    padding: 0; /* Removes default space inside */
+}
+
+body { 
+    font-family: Arial, sans-serif; /* Sets the font style */
+    background-color: #f9f9f9; /* Light grey background */
+    color: #333; /* Dark grey text */
+}
+
+header {
+    background-color: #0077cc; /* Blue background from root */
+    color: white; /* white text */
+    text-align: center; /* Centers text */
+    padding: 20px; /* Adds space inside */
+} 
+
+section {
+    padding: 20px; /* Adds spcae inside */
+    max-width: 800px; /* Page content won't stretch too wide */
+    margin: auto; /* Centers the section */
+    
+}
+
+h2, h3 {
+    color: #0077cc; /* Blue section titles */
+}
+
+h4 {
+    margin-top: 5px; /* Gap at the top */
+}
+
+ul {
+    list-style-type: square; /* Bullet point style, square */
+}
+
+footer {
+    background-color: #333; /* Dark background */
+    color: white; /* White text */
+    text-align: center; /* Center text */
+    padding: 10px; /* Space inside */
+}
+        </style>
+    </head>
+    
+    <body>
+        <header>
+            <h1>ComeBackDev</h1>
+            <p>Aspiring Full-Stack Developer & Music Lover</p>
+        </header>
+
+        <section class="about-section">
+            <h2>About Us</h2>
+            <p>I'm passionate about creating technology that inspires people and music that moves souls.
+                From coding websites and apps to writing catchy hooks. I'm on a journey to master both programming and music. 
+                Every day is another step towards becoming a world=class developer and artist.
+            </p>
+        </section>
+
+        <section class="skills-section">
+            <h3>Skills</h3>
+            <h4>Programming Skills</h4>
+            <ul>
+                <li>HTML & CSS</li>
+                <li>Git & GitHub</li>
+                <li>JavaScript (learning)</li>
+                <li>Python (learning)</li>
+                
+            </ul>
+            <h4>Music Skills</h4>
+            <ul>
+                <li>Songwriting</li>
+                <li>Beat Selection</li>
+                <li>Music Creation</li>
+                <li>Performance</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>Connect with me:
+                <a href="mailto:mycomebacktechjourney@gmail.com">
+                    mycomebacktechjourney@gmail.com
+                </a>
+            </p>    
+        </footer>
+    </body>
+</html>
